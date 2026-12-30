@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+streamlit
+langchain-google-genai
+langchain-core
